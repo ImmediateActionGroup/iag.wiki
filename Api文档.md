@@ -26,14 +26,14 @@
 - `PUT /posts/{id}collection` 取消收藏
 
 ### 3、评论相关
-- `POST /posts/{id}/comments` 添加评论
-- `GET /posts/{id}/comments/{id}` 查询某条评论信息
-- `DELETE /posts/{id}/comments/{id}` 删除某个回复
+- `POST /comments` 添加评论
+- `GET /comments/{id}` 查询某条评论信息
+- `DELETE /comments/{id}` 删除某个回复
 
-- `POST /posts/{id}/comments/{id}/like` 点赞回复
-- `PUT /posts/{id}/comments/{id}/like` 取消点赞
+- `POST /comments/{id}/like` 点赞回复
+- `PUT /comments/{id}/like` 取消点赞
 
-- `POST /posts/{id}/comments/{id}/comments` 评论回复
+- `POST /comments/{id}/comments` 评论回复
 
 ### 4、板块相关
 - `POST /board` 增加板块
